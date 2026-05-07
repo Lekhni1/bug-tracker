@@ -1,0 +1,6 @@
+*.java linguist-language=Java
+*.tsx linguist-language=TypeScript
+*.ts linguist-language=TypeScript
+*.js linguist-language=JavaScript
+*.css linguist-language=CSS
+*.py linguist-detectable=false
